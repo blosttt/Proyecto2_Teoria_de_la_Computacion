@@ -1,0 +1,28 @@
+{
+    "configuracion_generador": {
+        "profundidad_maxima_default": 5,
+        "cantidad_default": {
+            "validos": 10,
+            "invalidos": 5,
+            "extremos": 3
+        },
+        "mutaciones_habilitadas": [
+            "eliminar_operador",
+            "parentesis_desbalanceados", 
+            "operador_faltante",
+            "operando_faltante",
+            "caracter_extra",
+            "orden_invalido"
+        ],
+        "criterios_extremos": [
+            "profundidad",
+            "longitud", 
+            "complejidad"
+        ]
+    },
+    "metricas": {
+        "exportar_tiempos": true,
+        "calcular_promedios": true,
+        "contar_operadores": true
+    }
+}
