@@ -1,0 +1,14 @@
+# Gramática de Expresiones Aritméticas
+# Formato: No-Terminal -> Producción1 | Producción2 | ...
+
+# Expresión: suma, resta o término
+E -> E + T | E - T | T
+
+# Término: multiplicación, división o factor
+T -> T * F | T / F | F
+
+# Factor: número, paréntesis o expresión
+F -> ( E ) | num
+
+# Número: expresión regular para dígitos
+num -> [0-9]+
